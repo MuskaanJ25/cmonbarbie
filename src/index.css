@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans text-base text-zinc-900;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.65), transparent 30%),
+    radial-gradient(circle at 80% 15%, rgba(255, 223, 255, 0.75), transparent 32%),
+    radial-gradient(circle at 50% 80%, rgba(255, 194, 240, 0.65), transparent 30%),
+    linear-gradient(145deg, #ffe4f7 0%, #f4d3ff 45%, #f0b9ff 100%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glitter-overlay {
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.85) 1px, transparent 1px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.55) 1.5px, transparent 1.5px);
+  background-size: 22px 22px, 31px 31px;
+  background-position: 0 0, 12px 8px;
+}
